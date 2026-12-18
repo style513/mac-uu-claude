@@ -20,6 +20,14 @@
 #result{display:block;margin-top:9px;font-weight:600;overflow-wrap:anywhere;font-size:14px;color:#075e52}#result:empty{display:none}#result.bad{color:#962827}
 details code{color:#28414f}header{padding-bottom:clamp(20px,4vw,31px)}
 @media(max-width:540px){main{margin-top:14px}.help{padding:15px}.help h2{font-size:16px}.os{font-size:13px}.verify label{width:100%;text-align:center}h1{font-size:25px}footer a{margin-bottom:3px}.act{margin-top:20px}}
+
+.help .actions{display:flex;align-items:center;gap:10px 14px;flex-wrap:wrap;margin:13px 0 12px}
+.help .settings{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-weight:600;background:#006b60;color:#fff;padding:9px 16px;border-radius:9px;font-size:15px;text-decoration:none;min-height:42px}
+.help .settings:hover{background:#005149}.help .settings:focus-visible{outline:3px solid #2873a6;outline-offset:3px}
+.help .verify{margin-top:0;gap:4px 10px}.help .verify label{min-height:42px;display:inline-flex;justify-content:center;align-items:center}
+.help .fallback{border-top:1px solid #eadfbf;padding-top:9px;margin-top:12px;color:#6d5f42;font-size:13px}
+.help .filename{font-weight:600;overflow-wrap:anywhere}
+@media(max-width:630px){.help .actions{align-items:stretch;flex-direction:column;gap:9px}.help .verify{justify-content:center}.help .verify label{width:100%}}
 </style>
 </head>
 <body><main>
@@ -29,11 +37,15 @@ details code{color:#28414f}header{padding-bottom:clamp(20px,4vw,31px)}
 <p>下载并解压 ZIP，双击 .command 脚本即可从官方渠道安装缺少的应用。保留已有版本，两款应用随当前用户登录启动。UU 就绪后，接电时系统保持唤醒，显示器仍可熄屏。</p>
 <div class="act"><a class="btn" download="Mac-UU-Claude.zip" href="./Mac-UU-Claude.zip"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg> 下载 Mac 安装脚本</a><span class="sub">ZIP · 5.3 KB · 首次安装需联网</span></div>
 <aside class="help" aria-labelledby="help-title">
-<h2 id="help-title"><svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 9 4v6c0 4-5 8-9 10-4-2-9-6-9-10V6z"/><path d="M12 8v4m0 4v.1"/></svg>遇到「未打开」或「Apple 无法验证」？</h2>
-<p>这个独立脚本未经 Apple 签名或公证。请先点「完成」，核对文件和下方源码，确认信任后再继续。</p>
-<p>在 <strong>系统设置 → 隐私与安全性 → 安全性</strong> 找到对应的 .command 文件，点<strong>「仍要打开」</strong>，再按提示确认。若超过一小时，请重新双击脚本后再查看。<a href="https://support.apple.com/zh-cn/guide/mac-help/mh40616/mac">Apple 说明</a></p>
-<div class="verify" id="verify" style="display:none"><input type="file" id="file"><label for="file">选择 ZIP 或脚本校验</label><small>仅在本机计算 SHA-256，不上传文件</small></div>
+<h2 id="help-title"><svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 9 4v6c0 4-5 8-9 10-4-2-9-6-9-10V6z"/><path d="M12 8v4m0 4v.1"/></svg>提示「Apple 无法验证」？</h2>
+<p>请点<strong>「完成」</strong>。脚本未经签名和公证，核对文件与源码、确认信任后再继续。</p>
+<div class="actions">
+<a class="settings" href="x-apple.systempreferences:com.apple.settings.PrivacySecurity.extension?Security" aria-describedby="settings-instruction">打开隐私与安全性<svg width="16" height="16" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 15 15 5M5 5h10v10"/></svg></a>
+<div class="verify" id="verify" style="display:none"><input type="file" id="file"><label for="file">选择 ZIP 或脚本校验</label><small>仅在本机校验，不上传</small></div>
+</div>
 <output id="result" role="status" aria-live="polite"></output>
+<p id="settings-instruction">若浏览器询问，请选「打开系统设置」。在「安全性」中确认文件名为 <span class="filename">安装网易UU远程和Claude.command</span>，再点<strong>「仍要打开」</strong>并按提示确认。</p>
+<p class="fallback">未跳转？前往「系统设置 → 隐私与安全性 → 安全性」。超过一小时请重新双击脚本。<a href="https://support.apple.com/zh-cn/guide/mac-help/mh40616/mac">Apple 说明</a></p>
 </aside>
 </header>
 <section>
