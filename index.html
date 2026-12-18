@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-x59G82oiUm8bugCe9HM7ThEMdjLmFY7xLbPNFWCFvkU='; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-BDmQrKtDn2wEHO0r6SGBbA/eCW8aeutidgLFBdup62o='; base-uri 'none'; form-action 'none'">
 <title>Mac 一键安装 · 网易 UU 远程和 Claude</title>
 <style>
 *{box-sizing:border-box}body{background:#f5f6f8;color:#192329;font:16px/1.68 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;margin:0}main{width:min(810px,92%);margin:clamp(24px,6vh,72px) auto 48px}header,section{border:1px solid #e2e7e8;border-radius:22px;background:white;padding:clamp(22px,5vw,42px)}header{position:relative;overflow:hidden}header:before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:#026b61}h1{font-size:clamp(26px,4.3vw,38px);line-height:1.24;margin:22px 0 12px;letter-spacing:-.8px}p{margin:6px 0 0;color:#50606a}.os{display:flex;align-items:center;gap:9px;color:#06665e;font-weight:600;font-size:14px}.btn{background:#006b60;display:inline-flex;align-items:center;justify-content:center;gap:12px;color:white;text-decoration:none;border-radius:12px;font-weight:600;font-size:17px;min-height:54px;padding:12px 25px}.btn:hover{background:#005149}.btn:focus-visible{outline:3px solid #2873a6;outline-offset:4px}.btn svg{width:21px}.act{display:flex;align-items:center;gap:12px 20px;flex-wrap:wrap;margin-top:26px}.sub,footer{font-size:13px;color:#54636d}section{margin:16px 0;padding-block:27px}ol{margin:0;padding:0;list-style:none;counter-reset:step}li{padding-left:44px;position:relative;margin-bottom:19px;counter-increment:step}li:last-child{margin:0}li:before{content:counter(step);display:grid;place-items:center;width:29px;height:29px;background:#e4f4ef;border-radius:50%;position:absolute;left:0;color:#006b60;font-weight:650}li p{font-size:15px;margin:2px 0 0}a{color:#005d56;text-underline-offset:3px}details{margin-top:20px;padding-top:15px;border-top:1px solid #e2e7e8;font-size:14px}summary{cursor:pointer;font-weight:600}code,pre{font:13px/1.6 Menlo,monospace;overflow-wrap:anywhere}pre{background:#17282e;color:#edf6f4;border-radius:10px;overflow:auto;padding:16px;max-height:50vh}footer{padding:0 9px}footer a{display:inline-block;margin-right:16px}strong{font-weight:620}@media(max-width:500px){.btn{width:100%}.sub{margin:auto}li{padding-left:37px}h1{letter-spacing:0}}
@@ -50,8 +50,8 @@ details code{color:#28414f}header{padding-bottom:clamp(20px,4vw,31px)}
 <header>
 <div class="os"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M12 17v3m-4 0h8M7 11h10l-3 3m-4-6-3 3"/></svg> macOS 13 及以上 · Apple 芯片 / Intel</div>
 <h1>网易 UU 远程和 Claude 桌面版</h1>
-<p>下载并解压 ZIP，双击 .command 脚本即可从官方渠道安装缺少的应用。保留已有版本，两款应用随当前用户登录启动。UU 就绪后，接电时系统保持唤醒，显示器仍可熄屏。</p>
-<div class="act"><a class="btn" download="Mac-UU-Claude.zip" href="./Mac-UU-Claude.zip"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg> 下载 Mac 安装脚本</a><a class="host-jump" href="#uu-host">设置 UU 被控权限<svg width="16" height="16" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3v14m-6-6 6 6 6-6"/></svg></a><span class="sub">ZIP · 5.3 KB · 首次安装需联网</span></div>
+<p>双击解压后的 .command 脚本，自动从官方渠道补装应用并保留已有版本。安装结束后，脚本会依次打开 UU 的两项权限设置。</p>
+<div class="act"><a class="btn" download="Mac-UU-Claude.zip" href="./Mac-UU-Claude.zip"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg> 下载 Mac 安装脚本</a><a class="host-jump" href="#uu-host">手动设置 UU 权限<svg width="16" height="16" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3v14m-6-6 6 6 6-6"/></svg></a><span class="sub">ZIP · 6.7 KB · 需联网</span></div>
 <aside class="help" aria-labelledby="help-title">
 <h2 id="help-title"><svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 9 4v6c0 4-5 8-9 10-4-2-9-6-9-10V6z"/><path d="M12 8v4m0 4v.1"/></svg>提示「Apple 无法验证」？</h2>
 <p>请点<strong>「完成」</strong>。脚本未经签名和公证，核对文件与源码、确认信任后再继续。</p>
@@ -60,23 +60,25 @@ details code{color:#28414f}header{padding-bottom:clamp(20px,4vw,31px)}
 <div class="verify" id="verify" style="display:none"><input type="file" id="file"><label for="file">选择 ZIP 或脚本校验</label><small>仅在本机校验，不上传</small></div>
 </div>
 <output id="result" role="status" aria-live="polite"></output>
-<p id="settings-instruction">若浏览器询问，请选「打开系统设置」。在「安全性」中确认文件名为 <span class="filename">安装网易UU远程和Claude.command</span>，再点<strong>「仍要打开」</strong>并按提示确认。</p>
+<p id="settings-instruction">若浏览器询问，请选「打开系统设置」。在「安全性」中核对本次解压的文件 <span class="filename">安装网易UU远程和Claude.command</span>，再点<strong>「仍要打开」</strong>并按提示确认。</p>
 <p class="fallback">未跳转？前往「系统设置 → 隐私与安全性 → 安全性」。超过一小时请重新双击脚本。<a href="https://support.apple.com/zh-cn/guide/mac-help/mh40616/mac">Apple 说明</a></p>
 </aside>
 </header>
 <section>
 <ol>
 <li><strong>在要安装的 Mac 上打开</strong><p>如果浏览器没有自动解压，先双击 ZIP。然后双击「安装网易UU远程和Claude.command」。终端会显示进度，直到出现完成或错误提示。</p></li>
-<li><strong>按 macOS 提示授权</strong><p>安装 UU 和调整接电睡眠可能需要管理员验证。允许“终端”控制“系统事件”可写入登录项。已完成的步骤可在下次运行时跳过。</p></li>
-<li><strong>登录应用</strong><p>根据需要登录网易 UU 远程和 Claude。若这台 Mac 只用来控制其他设备，可跳过下方被控权限设置。</p></li>
+<li><strong>按 macOS 提示授权</strong><p>按需完成管理员验证，允许“终端”控制“系统事件”以设置登录项。两款应用随当前账户登录启动。UU 就绪后，接电时系统保持唤醒，显示器仍可熄屏。</p></li>
+<li><strong>按脚本提示设置 UU 权限</strong><p>在「辅助功能」打开网易 UU 远程的开关，点小窗口的<strong>「下一步」</strong>，再到「录屏与系统录音」打开 UU 的开关。只使用主控功能时，点「跳过」。</p></li>
+<li><strong>登录并设置被控端</strong><p>按需登录应用。在被控 Mac 上打开 UU 的「设置 → 安全」，勾选「允许本设备被控」并保存。确认可以断开当前连接后，退出并重新打开 UU。</p></li>
 </ol>
 <details><summary>查看脚本源码、校验值与恢复方法</summary>
 <p>脚本会核对两款应用的签名与发布团队，并调用 macOS 进行安全检查。若系统明确提示恶意软件、文件已损坏或会损坏电脑，请停止安装。<a href="https://support.apple.com/zh-cn/102445">Apple 安全提示</a></p>
 <p>脚本不改自动登录、账户密码、FileVault、电池睡眠或来电启动。取消登录启动可在“系统设置 → 通用 → 登录项与扩展”中移除对应应用。如更改了睡眠，终端会显示恢复原值的命令。</p>
-<p>ZIP 文件 SHA-256</p><code>42f9e4d911a151e023e53d4cb5c14bfab1db0249837942523e7c7eb1151887e8</code><p>解压后的 .command 文件 SHA-256</p><code>7de81b40819e39bba3b123a178b4b1dffce47ff1d3edeba09a04e9ced47dcdd9</code>
+<p>ZIP 文件 SHA-256</p><code>4fff50662db3804bb0a6e5e3b1f2a3998bb4154c392959bdff7bfce3797a9a63</code><p>解压后的 .command 文件 SHA-256</p><code>4a5915696f8bcbd2eb6100c8681cf73e8018d58daa0a9b1373eac316c9141577</code>
 <pre>#!/bin/bash
 # macOS 13+，双击本文件即可。以当前桌面账户运行，切勿用 sudo 启动整个脚本。
-# --check 只读检查本机；--verify-downloads 仅下载验签，结束后自动清理。
+# --check 只读检查本机。--verify-downloads 仅下载验签，结束后清理。
+# --uu-permissions 只核验已安装的 UU 并打开两项系统设置，不执行安装。
 set -uo pipefail
 export PATH=/usr/bin:/bin:/usr/sbin:/sbin
 export LC_ALL=C
@@ -189,6 +191,57 @@ get_claude() {
     say &quot;  Claude Desktop  $(version_of &quot;$app&quot;) 签名及发布团队检查通过。&quot;
 }
 
+# 设置页只能由用户授权。用独立的小窗口等用户确认，不读系统隐私数据库或代点开关。
+uu_next_step() {
+    /usr/bin/osascript -l JavaScript - &lt;&lt;&#x27;GUIDE&#x27;
+ObjC.import(&#x27;AppKit&#x27;)
+function run() {
+    const app = $.NSApplication.sharedApplication
+    app.setActivationPolicy($.NSApplicationActivationPolicyAccessory)
+    const box = $.NSAlert.alloc.init
+    box.messageText = &#x27;UU 被控设置  1 / 2  ·  辅助功能&#x27;
+    box.informativeText = &#x27;在系统设置里打开“网易 UU 远程”的开关。若未列出，可点“＋”从“应用程序”添加。\n\n完成后点“下一步”，在“录屏与系统录音”上方列表中也为 UU 打开开关。\n\n只用这台 Mac 控制其他电脑？可跳过。&#x27;
+    box.addButtonWithTitle(&#x27;下一步&#x27;)
+    const skip = box.addButtonWithTitle(&#x27;跳过&#x27;)
+    skip.keyEquivalent = &#x27;\u001b&#x27;
+    box.layout
+    const win = box.window
+    win.title = &#x27;网易 UU 远程 · 被控设置&#x27;
+    win.level = $.NSFloatingWindowLevel
+    win.hidesOnDeactivate = false
+    win.movableByWindowBackground = true
+    const screen = $.NSScreen.mainScreen.visibleFrame
+    win.setFrameTopLeftPoint($.NSMakePoint(screen.origin.x + 16, screen.origin.y + screen.size.height - 18))
+    app.activateIgnoringOtherApps(true)
+    return Number(box.runModal) === 1000 ? &#x27;next&#x27; : &#x27;skip&#x27;
+}
+GUIDE
+}
+
+uu_permissions() {
+    local choice=&#x27;&#x27; link=&#x27;x-apple.systempreferences:com.apple.settings.PrivacySecurity.extension&#x27;
+    say &#x27;&#x27;
+    say &#x27;UU 被控设置。只在需要被控制的 Mac 上为网易 UU 远程授权，主控端可跳过。&#x27;
+    say &#x27;  1/2 辅助功能。请打开网易 UU 远程旁的开关，完成后点击小窗口的“下一步”。&#x27;
+    if ! /usr/bin/open &quot;$link?Privacy_Accessibility&quot;; then
+        say &#x27;  请手动打开“系统设置 → 隐私与安全性 → 辅助功能”。&#x27;
+    fi
+    if ! choice=$(uu_next_step); then
+        choice=$(/usr/bin/osascript -e &#x27;button returned of (display dialog &quot;请在“辅助功能”中为网易 UU 远程打开开关，完成后点“下一步”打开录屏与系统录音。&quot; with title &quot;UU 被控设置&quot; buttons {&quot;跳过&quot;, &quot;下一步&quot;} default button &quot;下一步&quot;)&#x27;) || choice=&#x27;skip&#x27;
+    fi
+    case &quot;$choice&quot; in
+        next|下一步) ;;
+        *) say &#x27;已跳过后续权限引导。没有更改任何开关。&#x27;; return 0 ;;
+    esac
+    say &#x27;  2/2 录屏与系统录音。请在上方列表为网易 UU 远程打开开关，仅系统录音不含画面。&#x27;
+    if ! /usr/bin/open &quot;$link?Privacy_ScreenCapture&quot;; then
+        problem &#x27;无法打开录屏设置，请前往“系统设置 → 隐私与安全性 → 录屏与系统录音”。&#x27;
+    fi
+    say &#x27;列表中没有 UU 时，可点“＋”从“应用程序”添加网易 UU 远程。&#x27;
+    say &#x27;在 UU → 设置 → 安全中勾选“允许本设备被控”并保存。确认方便断开当前连接后，退出并重新打开 UU。&#x27;
+    say &#x27;引导只打开设置页面，未读取或修改授权状态。&#x27;
+}
+
 # 使用当前用户的“登录时打开”，不写自定义后台守护服务。
 add_login_item() {
     /usr/bin/osascript - &quot;$1&quot; &lt;&lt;&#x27;APPLESCRIPT&#x27;
@@ -241,17 +294,22 @@ ADMIN
 }
 
 case &quot;$MODE&quot; in
-    install|--check|--verify-downloads) ;;
-    *) stop &#x27;双击安装，或使用 --check 检查本机、--verify-downloads 仅下载并验签。&#x27; ;;
+    install|--check|--verify-downloads|--uu-permissions) ;;
+    *) stop &#x27;双击安装，或使用 --check 检查、--verify-downloads 验签、--uu-permissions 仅打开 UU 授权引导。&#x27; ;;
 esac
 [[ &quot;$(/usr/bin/uname -s)&quot; == Darwin ]] || stop &#x27;此文件仅适用于 macOS。&#x27;
 osver=$(/usr/bin/sw_vers -productVersion)
 [[ &quot;${osver%%.*}&quot; -ge 13 ]] || stop &#x27;请在 macOS 13 或更新系统上运行。&#x27;
 [[ $EUID -ne 0 ]] || stop &#x27;请用登录桌面的普通账户双击运行，不要在脚本前加 sudo。&#x27;
-if [[ &quot;$MODE&quot; == install ]]; then
+if [[ &quot;$MODE&quot; == install || &quot;$MODE&quot; == --uu-permissions ]]; then
     [[ &quot;$(/usr/bin/stat -f %u /dev/console)&quot; == &quot;$EUID&quot; ]] || stop &#x27;请在需要自动启动应用的用户桌面内运行。&#x27;
 fi
 say &quot;网易 UU 远程  +  Claude Desktop    |    macOS $osver&quot;
+if [[ &quot;$MODE&quot; == --uu-permissions ]]; then
+    verify_app &quot;$UU_APP&quot; &quot;$UU_ID&quot; &quot;$UU_TEAM&quot; || stop &#x27;请先安装官方网易 UU 远程并确认它位于“应用程序”中。&#x27;
+    uu_permissions
+    exit &quot;$issues&quot;
+fi
 if [[ &quot;$MODE&quot; == --verify-downloads ]]; then
     say &#x27;验证模式。只下载、验签和清理，不安装或修改系统。&#x27;
     uu=missing; claude=missing
@@ -371,15 +429,22 @@ if [[ &quot;$issues&quot; == 0 ]]; then
 else
     say &#x27;有项目未完成，请查看上方提示。处理后可以再次双击，已装好的应用会保留。&#x27;
 fi
-say &#x27;要作为被控端，请在 UU 中允许本设备被控，并在系统中授权辅助功能、录屏与系统录音。&#x27;
+# 登录项和安装器的系统弹窗结束后，再打开权限页，避免多个窗口抢焦点。
+if [[ &quot;$uu&quot; == installed ]]; then
+    cleanup
+    WORK=&#x27;&#x27;
+    uu_permissions
+else
+    say &#x27;UU 未安装或未通过校验，跳过被控权限引导。&#x27;
+fi
 say &#x27;请自行登录账户。脚本不会重启电脑。&#x27;
 exit &quot;$issues&quot;
 </pre>
 </details>
 </section>
 <section id="uu-host" aria-labelledby="uu-title" tabindex="-1">
-<h2 id="uu-title">UU 被控权限</h2>
-<p>只在需要被远程控制的 Mac 上操作。下方按钮打开本机设置，授权由你确认。</p>
+<h2 id="uu-title">UU 被控权限 · 手动设置</h2>
+<p>如果已跳过脚本引导，或需要再次设置，可在被控 Mac 上用下方按钮打开设置。</p>
 <ol>
 <li><strong>在 UU 中允许这台 Mac 被控</strong><p>点 UU 右上角「设置」→「安全」，勾选「允许本设备被控」并保存。</p></li>
 <li><strong>分别为网易 UU 远程开启两项权限</strong><p>点击下方按钮，按提示打开系统设置。在两个列表中分别开启「网易 UU 远程」。</p>
@@ -397,7 +462,7 @@ exit &quot;$issues&quot;
 'use strict';
 const fileInput=document.getElementById('file');
 const result=document.getElementById('result');
-const hashes=new Map([['42f9e4d911a151e023e53d4cb5c14bfab1db0249837942523e7c7eb1151887e8','ZIP 压缩包'],['7de81b40819e39bba3b123a178b4b1dffce47ff1d3edeba09a04e9ced47dcdd9','.command 脚本']]);
+const hashes=new Map([['4fff50662db3804bb0a6e5e3b1f2a3998bb4154c392959bdff7bfce3797a9a63','ZIP 压缩包'],['4a5915696f8bcbd2eb6100c8681cf73e8018d58daa0a9b1373eac316c9141577','.command 脚本']]);
 let serial=0;
 document.getElementById('verify').style.display='flex';
 fileInput.addEventListener('change', async () => {
@@ -407,7 +472,11 @@ fileInput.addEventListener('change', async () => {
   if (!file) return;
   fileInput.value='';
   result.className='bad';
-  if (file.size!==5446 && file.size!==13599) {
+  if (file.size===5446 || file.size===13599) {
+    result.textContent='这可能是旧版文件。请重新下载本页 ZIP，并选择新解压的脚本。';
+    return;
+  }
+  if (file.size!==6874 && file.size!==17114) {
     result.textContent='文件大小与此版本不符，请勿运行。请从本页重新下载并选择原文件。';
     return;
   }
