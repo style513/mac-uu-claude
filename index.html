@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-x59G82oiUm8bugCe9HM7ThEMdjLmFY7xLbPNFWCFvkU='; base-uri 'none'; form-action 'none'">
+<title>Mac 一键安装 · 网易 UU 远程和 Claude</title>
+<style>
+*{box-sizing:border-box}body{background:#f5f6f8;color:#192329;font:16px/1.68 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;margin:0}main{width:min(810px,92%);margin:clamp(24px,6vh,72px) auto 48px}header,section{border:1px solid #e2e7e8;border-radius:22px;background:white;padding:clamp(22px,5vw,42px)}header{position:relative;overflow:hidden}header:before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:#026b61}h1{font-size:clamp(26px,4.3vw,38px);line-height:1.24;margin:22px 0 12px;letter-spacing:-.8px}p{margin:6px 0 0;color:#50606a}.os{display:flex;align-items:center;gap:9px;color:#06665e;font-weight:600;font-size:14px}.btn{background:#006b60;display:inline-flex;align-items:center;justify-content:center;gap:12px;color:white;text-decoration:none;border-radius:12px;font-weight:600;font-size:17px;min-height:54px;padding:12px 25px}.btn:hover{background:#005149}.btn:focus-visible{outline:3px solid #2873a6;outline-offset:4px}.btn svg{width:21px}.act{display:flex;align-items:center;gap:12px 20px;flex-wrap:wrap;margin-top:26px}.sub,footer{font-size:13px;color:#54636d}section{margin:16px 0;padding-block:27px}ol{margin:0;padding:0;list-style:none;counter-reset:step}li{padding-left:44px;position:relative;margin-bottom:19px;counter-increment:step}li:last-child{margin:0}li:before{content:counter(step);display:grid;place-items:center;width:29px;height:29px;background:#e4f4ef;border-radius:50%;position:absolute;left:0;color:#006b60;font-weight:650}li p{font-size:15px;margin:2px 0 0}a{color:#005d56;text-underline-offset:3px}details{margin-top:20px;padding-top:15px;border-top:1px solid #e2e7e8;font-size:14px}summary{cursor:pointer;font-weight:600}code,pre{font:13px/1.6 Menlo,monospace;overflow-wrap:anywhere}pre{background:#17282e;color:#edf6f4;border-radius:10px;overflow:auto;padding:16px;max-height:50vh}footer{padding:0 9px}footer a{display:inline-block;margin-right:16px}strong{font-weight:620}@media(max-width:500px){.btn{width:100%}.sub{margin:auto}li{padding-left:37px}h1{letter-spacing:0}}
+
+.help{background:#fffbf0;border:1px solid #f1deac;border-radius:14px;margin-top:23px;padding:17px 20px;font-size:15px;line-height:1.65}
+.help h2{display:flex;align-items:center;gap:9px;font-size:17px;line-height:1.45;color:#66450f;margin:0 0 6px}
+.help p{color:#514934;margin:5px 0}.help svg{flex:none}
+.verify{display:flex;align-items:center;flex-wrap:wrap;gap:7px 14px;margin-top:13px}
+.verify input{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+.verify label{cursor:pointer;border:1px solid #94bcb1;border-radius:9px;background:white;color:#005d56;padding:7px 13px;font-weight:600;font-size:14px}
+.verify label:hover{background:#ecf7f3}.verify input:focus-visible+label{outline:3px solid #2873a6;outline-offset:3px}
+.verify small{font-size:13px;color:#71664e}
+#result{display:block;margin-top:9px;font-weight:600;overflow-wrap:anywhere;font-size:14px;color:#075e52}#result:empty{display:none}#result.bad{color:#962827}
+details code{color:#28414f}header{padding-bottom:clamp(20px,4vw,31px)}
+@media(max-width:540px){main{margin-top:14px}.help{padding:15px}.help h2{font-size:16px}.os{font-size:13px}.verify label{width:100%;text-align:center}h1{font-size:25px}footer a{margin-bottom:3px}.act{margin-top:20px}}
+</style>
+</head>
+<body><main>
+<header>
+<div class="os"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M12 17v3m-4 0h8M7 11h10l-3 3m-4-6-3 3"/></svg> macOS 13 及以上 · Apple 芯片 / Intel</div>
+<h1>网易 UU 远程和 Claude 桌面版</h1>
+<p>下载并解压 ZIP，双击 .command 脚本即可从官方渠道安装缺少的应用。保留已有版本，两款应用随当前用户登录启动。UU 就绪后，接电时系统保持唤醒，显示器仍可熄屏。</p>
+<div class="act"><a class="btn" download="Mac-UU-Claude.zip" href="./Mac-UU-Claude.zip"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg> 下载 Mac 安装脚本</a><span class="sub">ZIP · 5.3 KB · 首次安装需联网</span></div>
+<aside class="help" aria-labelledby="help-title">
+<h2 id="help-title"><svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 9 4v6c0 4-5 8-9 10-4-2-9-6-9-10V6z"/><path d="M12 8v4m0 4v.1"/></svg>遇到「未打开」或「Apple 无法验证」？</h2>
+<p>这个独立脚本未经 Apple 签名或公证。请先点「完成」，核对文件和下方源码，确认信任后再继续。</p>
+<p>在 <strong>系统设置 → 隐私与安全性 → 安全性</strong> 找到对应的 .command 文件，点<strong>「仍要打开」</strong>，再按提示确认。若超过一小时，请重新双击脚本后再查看。<a href="https://support.apple.com/zh-cn/guide/mac-help/mh40616/mac">Apple 说明</a></p>
+<div class="verify" id="verify" style="display:none"><input type="file" id="file"><label for="file">选择 ZIP 或脚本校验</label><small>仅在本机计算 SHA-256，不上传文件</small></div>
+<output id="result" role="status" aria-live="polite"></output>
+</aside>
+</header>
+<section>
+<ol>
+<li><strong>在要安装的 Mac 上打开</strong><p>如果浏览器没有自动解压，先双击 ZIP。然后双击「安装网易UU远程和Claude.command」。终端会显示进度，直到出现完成或错误提示。</p></li>
+<li><strong>按 macOS 提示授权</strong><p>安装 UU 和调整接电睡眠可能需要管理员验证。允许“终端”控制“系统事件”可写入登录项。已完成的步骤可在下次运行时跳过。</p></li>
+<li><strong>登录应用并设置远控</strong><p>按需登录 Claude。如果此 Mac 要被远程控制，请在 UU 中开启“允许本设备被控”，为 UU 授予辅助功能、录屏与系统录音权限，再按提示重新打开 UU。</p></li>
+</ol>
+<details><summary>查看脚本源码、校验值与恢复方法</summary>
+<p>脚本会核对两款应用的签名与发布团队，并调用 macOS 进行安全检查。若系统明确提示恶意软件、文件已损坏或会损坏电脑，请停止安装。<a href="https://support.apple.com/zh-cn/102445">Apple 安全提示</a></p>
+<p>脚本不改自动登录、账户密码、FileVault、电池睡眠或来电启动。取消登录启动可在“系统设置 → 通用 → 登录项与扩展”中移除对应应用。如更改了睡眠，终端会显示恢复原值的命令。</p>
+<p>ZIP 文件 SHA-256</p><code>42f9e4d911a151e023e53d4cb5c14bfab1db0249837942523e7c7eb1151887e8</code><p>解压后的 .command 文件 SHA-256</p><code>7de81b40819e39bba3b123a178b4b1dffce47ff1d3edeba09a04e9ced47dcdd9</code>
+<pre>#!/bin/bash
+# macOS 13+，双击本文件即可。以当前桌面账户运行，切勿用 sudo 启动整个脚本。
+# --check 只读检查本机；--verify-downloads 仅下载验签，结束后自动清理。
+set -uo pipefail
+export PATH=/usr/bin:/bin:/usr/sbin:/sbin
+export LC_ALL=C
+umask 022
+cd / || exit 1
+
+UU_URL=&#x27;https://api.nrd.nie.163.com/api/v1/release/dl/4?channel=gwqd&#x27;
+CLAUDE_FEED=&#x27;https://downloads.claude.ai/releases/darwin/universal/RELEASES.json&#x27;
+UU_APP=/Applications/UURemote.app
+CLAUDE_APP=/Applications/Claude.app
+UU_ID=com.netease.uuremote
+CLAUDE_ID=com.anthropic.claudefordesktop
+UU_TEAM=PU9BNSBJW7
+CLAUDE_TEAM=Q6L2SF6YDW
+MODE=${1:-install}
+WORK=&#x27;&#x27;
+uu_pid=&#x27;&#x27;
+claude_pid=&#x27;&#x27;
+issues=0
+
+say() { printf &#x27;%s\n&#x27; &quot;$*&quot;; }
+problem() { printf &#x27;  [注意] %s\n&#x27; &quot;$*&quot; &gt;&amp;2; issues=1; }
+stop() { printf &#x27;\n[停止] %s\n&#x27; &quot;$*&quot; &gt;&amp;2; exit 1; }
+exists() { [[ -e &quot;$1&quot; || -L &quot;$1&quot; ]]; }
+cleanup() {
+    local p
+    for p in &quot;$uu_pid&quot; &quot;$claude_pid&quot;; do
+        if [[ -n &quot;$p&quot; ]]; then wait &quot;$p&quot; 2&gt;/dev/null || :; fi
+    done
+    case &quot;$WORK&quot; in
+        /private/tmp/UU-Claude.????????) /bin/rm -r &quot;$WORK&quot; || say &quot;可在访达清理临时目录 $WORK&quot; ;;
+    esac
+}
+trap cleanup EXIT
+trap &#x27;exit 130&#x27; INT TERM HUP
+
+ac_sleep() {
+    /usr/bin/pmset -g custom | /usr/bin/awk &#x27;
+        /^AC Power:/ {ac=1;next}
+        /^[^[:space:]]/ {ac=0}
+        ac &amp;&amp; $1==&quot;sleep&quot; &amp;&amp; $2 ~ /^[0-9]+$/ {print $2;exit}&#x27;
+}
+version_of() {
+    /usr/bin/plutil -extract CFBundleShortVersionString raw -o - &quot;$1/Contents/Info.plist&quot;
+}
+verify_app() {
+    local app=&quot;$1&quot; identifier=&quot;$2&quot; team=&quot;$3&quot;
+    [[ -d &quot;$app&quot; &amp;&amp; ! -L &quot;$app&quot; &amp;&amp; -f &quot;$app/Contents/Info.plist&quot; ]] || return 1
+    /usr/bin/codesign --verify --deep --strict \
+        -R=&quot;anchor apple generic and identifier \&quot;$identifier\&quot; and certificate leaf[subject.OU] = \&quot;$team\&quot;&quot; &quot;$app&quot; || return 1
+    /usr/sbin/spctl --assess --type execute &quot;$app&quot;
+}
+fetch() {
+    /usr/bin/curl -q --fail --silent --show-error --location --max-redirs 6 \
+        --proto &#x27;=https&#x27; --proto-redir &#x27;=https&#x27; --connect-timeout 20 \
+        --speed-limit 1024 --speed-time 90 --max-time 1500 --retry 2 --retry-delay 3 \
+        --max-filesize &quot;$3&quot; --output &quot;$2&quot; &quot;$1&quot;
+}
+# 两个下载任务共用一个进度提示，避免终端进度条互相覆盖。
+progress() {
+    local seconds=0 uu_size cl_size
+    while { [[ -n &quot;$uu_pid&quot; ]] &amp;&amp; kill -0 &quot;$uu_pid&quot; 2&gt;/dev/null; } ||
+          { [[ -n &quot;$claude_pid&quot; ]] &amp;&amp; kill -0 &quot;$claude_pid&quot; 2&gt;/dev/null; }; do
+        /bin/sleep 1
+        seconds=$((seconds+1))
+        if (( seconds % 10 == 0 )); then
+            uu_size=$(/usr/bin/stat -f %z &quot;$WORK/UU.pkg&quot; 2&gt;/dev/null || echo 0)
+            cl_size=$(/usr/bin/stat -f %z &quot;$WORK/Claude.zip&quot; 2&gt;/dev/null || echo 0)
+            say &quot;  已用 ${seconds} 秒，本次已下载 $(( (uu_size + cl_size) / 1048576 )) MiB。&quot;
+        fi
+    done
+}
+get_uu() {
+    local pkg=&quot;$WORK/UU.pkg&quot; sig xml
+    say &#x27;  网易 UU 远程  正在从网易官方下载 ...&#x27;
+    fetch &quot;$UU_URL&quot; &quot;$pkg&quot; 600000000 || return 1
+    say &#x27;  网易 UU 远程  正在验证安装包 ...&#x27;
+    sig=$(/usr/sbin/pkgutil --check-signature &quot;$pkg&quot;) || return 1
+    [[ &quot;$sig&quot; == *&quot;Developer ID Installer:&quot;*&quot;($UU_TEAM)&quot;* ]] || return 1
+    /usr/sbin/spctl --assess --type install &quot;$pkg&quot; || return 1
+    /usr/sbin/pkgutil --expand &quot;$pkg&quot; &quot;$WORK/uu-check&quot; || return 1
+    xml=&quot;$WORK/uu-check/Distribution&quot;
+    [[ -f &quot;$xml&quot; ]] || return 1
+    /usr/bin/grep -Fq &#x27;id=&quot;com.netease.uuremote&quot; path=&quot;Applications/UURemote.app&quot;&#x27; &quot;$xml&quot; || return 1
+    say &#x27;  网易 UU 远程  安装包签名、发布团队和应用标识检查通过。&#x27;
+}
+get_claude() {
+    local feed=&quot;$WORK/releases.json&quot; url app min
+    say &#x27;  Claude Desktop  正在查询 Anthropic 官方版本 ...&#x27;
+    fetch &quot;$CLAUDE_FEED&quot; &quot;$feed&quot; 2097152 || return 1
+    url=$(/usr/bin/plutil -extract releases.0.updateTo.url raw -o - &quot;$feed&quot;) || return 1
+    [[ &quot;$url&quot; =~ ^https://downloads\.claude\.ai/releases/darwin/universal/[0-9.]+/Claude-[a-fA-F0-9]+\.zip$ ]] || return 1
+    say &#x27;  Claude Desktop  正在下载通用版，文件较大，请稍候 ...&#x27;
+    fetch &quot;$url&quot; &quot;$WORK/Claude.zip&quot; 2000000000 || return 1
+    say &#x27;  Claude Desktop  正在解压及验证应用 ...&#x27;
+    /usr/bin/ditto -xk &quot;$WORK/Claude.zip&quot; &quot;$WORK/unpack&quot; || return 1
+    app=&quot;$WORK/unpack/Claude.app&quot;
+    verify_app &quot;$app&quot; &quot;$CLAUDE_ID&quot; &quot;$CLAUDE_TEAM&quot; || return 1
+    min=$(/usr/bin/plutil -extract LSMinimumSystemVersion raw -o - &quot;$app/Contents/Info.plist&quot;) || return 1
+    if ! /usr/bin/awk -v current=&quot;$osver&quot; -v minimum=&quot;$min&quot; &#x27;BEGIN {
+        split(current, a, /[.]/); split(minimum, b, /[.]/)
+        for (i=1; i&lt;=3; i++) {
+            if (a[i]+0 &lt; b[i]+0) exit 1
+            if (a[i]+0 &gt; b[i]+0) exit 0
+        }
+    }&#x27;; then
+        say &quot;  此版本 Claude 要求 macOS $min 或更新系统。&quot;
+        return 1
+    fi
+    say &quot;  Claude Desktop  $(version_of &quot;$app&quot;) 签名及发布团队检查通过。&quot;
+}
+
+# 使用当前用户的“登录时打开”，不写自定义后台守护服务。
+add_login_item() {
+    /usr/bin/osascript - &quot;$1&quot; &lt;&lt;&#x27;APPLESCRIPT&#x27;
+on run argv
+    set appPath to item 1 of argv
+    tell application &quot;System Events&quot;
+        if (path of every login item) does not contain appPath then
+            make new login item at end of login items with properties {path:appPath, hidden:false}
+        end if
+        if (path of every login item) does not contain appPath then error &quot;未能在登录项中确认应用路径&quot;
+    end tell
+end run
+APPLESCRIPT
+}
+
+# 仅网易官方安装器和接电睡眠设置需要管理员权限，密码由 macOS 对话框处理。
+admin_tasks() {
+    local pkg=&#x27;&#x27; digest=&#x27;&#x27; description=&#x27;&#x27;
+    if [[ &quot;$uu&quot; == ready ]]; then
+        pkg=&quot;$WORK/UU.pkg&quot;
+        digest=$(/usr/bin/shasum -a 256 &quot;$pkg&quot;) || return 1
+        digest=${digest%% *}
+        [[ &quot;$digest&quot; =~ ^[0-9a-f]{64}$ ]] || return 1
+        description=&quot;安装网易 UU 远程。&quot;
+    fi
+    if [[ &quot;$change_sleep&quot; == yes ]]; then
+        description=&quot;${description}关闭接电时的系统自动睡眠，保留显示器熄屏。&quot;
+    fi
+    [[ -n &quot;$description&quot; ]] || return 0
+    /usr/bin/osascript - &quot;$pkg&quot; &quot;$digest&quot; &quot;$change_sleep&quot; &quot;$description&quot; &lt;&lt;&#x27;ADMIN&#x27;
+on run argv
+    set pkgPath to item 1 of argv
+    set expectedHash to item 2 of argv
+    set actionText to item 4 of argv
+    set cmd to &quot;set -e; export PATH=/usr/bin:/bin:/usr/sbin:/sbin; &quot;
+    if pkgPath is not &quot;&quot; then
+        set cmd to cmd &amp; &quot;stage=$(/usr/bin/mktemp -d /private/tmp/UU-Verified.XXXXXXXX); &quot;
+        set cmd to cmd &amp; &quot;trap &#x27;/bin/rm -r \&quot;$stage\&quot;&#x27; EXIT; &quot;
+        set cmd to cmd &amp; &quot;/bin/cp &quot; &amp; quoted form of pkgPath &amp; &quot; \&quot;$stage/UU.pkg\&quot;; &quot;
+        set cmd to cmd &amp; &quot;actual=$(/usr/bin/shasum -a 256 \&quot;$stage/UU.pkg\&quot;); &quot;
+        set cmd to cmd &amp; &quot;test \&quot;${actual%% *}\&quot; = &quot; &amp; quoted form of expectedHash &amp; &quot;; &quot;
+        set cmd to cmd &amp; &quot;test ! -e /Applications/UURemote.app; test ! -e /Applications/nrd-mac-client.app; &quot;
+        set cmd to cmd &amp; &quot;if /usr/bin/pgrep -x UURemote &gt;/dev/null; then exit 3; fi; &quot;
+        set cmd to cmd &amp; &quot;/usr/sbin/installer -pkg \&quot;$stage/UU.pkg\&quot; -target /; &quot;
+    end if
+    if item 3 of argv is &quot;yes&quot; then set cmd to cmd &amp; &quot;/usr/bin/pmset -c sleep 0; &quot;
+    do shell script cmd with administrator privileges with prompt actionText
+end run
+ADMIN
+}
+
+case &quot;$MODE&quot; in
+    install|--check|--verify-downloads) ;;
+    *) stop &#x27;双击安装，或使用 --check 检查本机、--verify-downloads 仅下载并验签。&#x27; ;;
+esac
+[[ &quot;$(/usr/bin/uname -s)&quot; == Darwin ]] || stop &#x27;此文件仅适用于 macOS。&#x27;
+osver=$(/usr/bin/sw_vers -productVersion)
+[[ &quot;${osver%%.*}&quot; -ge 13 ]] || stop &#x27;请在 macOS 13 或更新系统上运行。&#x27;
+[[ $EUID -ne 0 ]] || stop &#x27;请用登录桌面的普通账户双击运行，不要在脚本前加 sudo。&#x27;
+if [[ &quot;$MODE&quot; == install ]]; then
+    [[ &quot;$(/usr/bin/stat -f %u /dev/console)&quot; == &quot;$EUID&quot; ]] || stop &#x27;请在需要自动启动应用的用户桌面内运行。&#x27;
+fi
+say &quot;网易 UU 远程  +  Claude Desktop    |    macOS $osver&quot;
+if [[ &quot;$MODE&quot; == --verify-downloads ]]; then
+    say &#x27;验证模式。只下载、验签和清理，不安装或修改系统。&#x27;
+    uu=missing; claude=missing
+else
+    if [[ &quot;$MODE&quot; == install ]]; then
+        say &#x27;保留已有应用，补装缺少的应用，设置当前用户登录时打开，接电时防止系统自动睡眠。&#x27;
+        say &#x27;不修改自动登录、开机密码、文件保险箱、远程访问授权和电池模式。&#x27;
+    else
+        say &#x27;只读检查。不会安装、启动应用或更改设置。&#x27;
+    fi
+    uu=missing; claude=missing
+    if exists &quot;$UU_APP&quot;; then
+        if verify_app &quot;$UU_APP&quot; &quot;$UU_ID&quot; &quot;$UU_TEAM&quot;; then
+            uu=installed
+            say &quot;  已有网易 UU 远程 $(version_of &quot;$UU_APP&quot;)，保留当前版本和会话。&quot;
+        else
+            uu=blocked; problem &quot;已有 $UU_APP 未通过验证，未覆盖。&quot;
+        fi
+    elif exists /Applications/nrd-mac-client.app || exists &quot;$HOME/Applications/UURemote.app&quot; || /usr/bin/pgrep -x UURemote &gt;/dev/null; then
+        uu=blocked; problem &#x27;发现其他位置或运行中的 UU 远程。为避免中断连接，跳过网易安装器。&#x27;
+    else
+        say &#x27;  未安装网易 UU 远程。&#x27;
+    fi
+    if ! exists &quot;$CLAUDE_APP&quot; &amp;&amp; { exists &quot;$HOME/Applications/Claude.app&quot; || [[ ! -w /Applications ]]; }; then
+        CLAUDE_APP=&quot;$HOME/Applications/Claude.app&quot;
+    fi
+    if exists &quot;$CLAUDE_APP&quot;; then
+        if verify_app &quot;$CLAUDE_APP&quot; &quot;$CLAUDE_ID&quot; &quot;$CLAUDE_TEAM&quot;; then
+            claude=installed
+            say &quot;  已有 Claude Desktop $(version_of &quot;$CLAUDE_APP&quot;)，保留当前版本。&quot;
+        else
+            claude=blocked; problem &quot;已有 $CLAUDE_APP 未通过验证，未覆盖。&quot;
+        fi
+    else
+        say &#x27;  未安装 Claude Desktop。&#x27;
+    fi
+    before=$(ac_sleep) || before=&#x27;&#x27;
+    say &quot;  接电自动睡眠计时（分钟，0 表示关闭）  ${before:-未读到}&quot;
+    if [[ &quot;$MODE&quot; == --check ]]; then
+        say &#x27;只读检查结束。登录项可在“系统设置 → 通用 → 登录项与扩展”查看。&#x27;
+        exit &quot;$issues&quot;
+    fi
+fi
+
+WORK=$(/usr/bin/mktemp -d /private/tmp/UU-Claude.XXXXXXXX) || stop &#x27;无法创建临时目录。&#x27;
+if [[ &quot;$uu&quot; == missing ]]; then get_uu &amp; uu_pid=$!; fi
+if [[ &quot;$claude&quot; == missing ]]; then get_claude &amp; claude_pid=$!; fi
+progress
+if [[ -n &quot;$uu_pid&quot; ]]; then
+    if wait &quot;$uu_pid&quot;; then uu=ready; else
+        uu=failed; problem &#x27;网易 UU 下载或验签失败，未安装。官方入口 https://uuyc.163.com/&#x27;
+    fi
+    uu_pid=&#x27;&#x27;
+fi
+if [[ -n &quot;$claude_pid&quot; ]]; then
+    if wait &quot;$claude_pid&quot;; then claude=ready; else
+        claude=failed; problem &#x27;Claude 下载、解压或验签失败，未安装。官方入口 https://claude.com/download&#x27;
+    fi
+    claude_pid=&#x27;&#x27;
+fi
+if [[ &quot;$MODE&quot; == --verify-downloads ]]; then
+    say &#x27;下载验证结束。未执行安装。&#x27;
+    exit &quot;$issues&quot;
+fi
+
+change_sleep=no
+if [[ &quot;$uu&quot; == installed || &quot;$uu&quot; == ready ]]; then
+    if [[ &quot;$before&quot; =~ ^[0-9]+$ ]]; then
+        if [[ &quot;$before&quot; != 0 ]]; then change_sleep=yes; fi
+    else
+        problem &#x27;无法读取原接电睡眠值，已保留电源设置。&#x27;
+    fi
+    if ! admin_tasks; then problem &#x27;管理员授权已取消或安装器执行未完成。请检查下方回读结果。&#x27;; fi
+else
+    problem &#x27;UU 远程未就绪，保留原来的电源设置。&#x27;
+fi
+if [[ &quot;$uu&quot; == ready ]]; then
+    if verify_app &quot;$UU_APP&quot; &quot;$UU_ID&quot; &quot;$UU_TEAM&quot;; then
+        uu=installed; say &quot;  网易 UU 远程 $(version_of &quot;$UU_APP&quot;) 已安装并验签。&quot;
+    else
+        uu=failed; problem &#x27;没有检测到通过验证的 UU 应用，请查看安装提示。&#x27;
+    fi
+fi
+new_claude=no
+if [[ &quot;$claude&quot; == ready ]]; then
+    if ! exists &quot;$CLAUDE_APP&quot; &amp;&amp; /bin/mkdir -p &quot;${CLAUDE_APP%/*}&quot; &amp;&amp; \
+        /bin/mv -n &quot;$WORK/unpack/Claude.app&quot; &quot;$CLAUDE_APP&quot; &amp;&amp; verify_app &quot;$CLAUDE_APP&quot; &quot;$CLAUDE_ID&quot; &quot;$CLAUDE_TEAM&quot;; then
+        claude=installed; new_claude=yes; say &quot;  已安装并验签 $CLAUDE_APP&quot;
+    else
+        claude=failed; problem &#x27;Claude 安装或回读失败，请检查应用目录权限与可用空间。&#x27;
+    fi
+fi
+after=$(ac_sleep) || after=&#x27;&#x27;
+if [[ &quot;$after&quot; == 0 ]]; then
+    say &#x27;  已确认接电时系统不会因空闲自动睡眠，显示器熄屏时间不变。&#x27;
+    if [[ &quot;$change_sleep&quot; == yes ]]; then say &quot;  如需恢复本次更改，请执行  sudo pmset -c sleep $before&quot;; fi
+else
+    problem &quot;接电自动睡眠计时仍为 ${after:-未知}。&quot;
+fi
+
+if [[ &quot;$uu&quot; == installed || &quot;$claude&quot; == installed ]]; then
+    say &#x27;设置登录项。若系统询问是否允许“终端”控制“系统事件”，此操作用于添加并核对登录项。&#x27;
+    for app in &quot;$UU_APP&quot; &quot;$CLAUDE_APP&quot;; do
+        if [[ &quot;$app&quot; == &quot;$UU_APP&quot; &amp;&amp; &quot;$uu&quot; != installed ]]; then continue; fi
+        if [[ &quot;$app&quot; == &quot;$CLAUDE_APP&quot; &amp;&amp; &quot;$claude&quot; != installed ]]; then continue; fi
+        if add_login_item &quot;$app&quot;; then
+            say &quot;  已确认登录时打开  ${app##*/}&quot;
+        else
+            problem &quot;未能确认 ${app##*/} 的登录项。请在“系统设置 → 通用 → 登录项与扩展”中检查。&quot;
+        fi
+    done
+fi
+if [[ &quot;$new_claude&quot; == yes ]]; then /usr/bin/open -g &quot;$CLAUDE_APP&quot; || problem &#x27;请从访达打开 Claude。&#x27;; fi
+say &#x27;&#x27;
+if [[ &quot;$issues&quot; == 0 ]]; then
+    say &#x27;完成。两款应用将在此账户下次登录时打开。&#x27;
+else
+    say &#x27;有项目未完成，请查看上方提示。处理后可以再次双击，已装好的应用会保留。&#x27;
+fi
+say &#x27;要作为被控端，请在 UU 中允许本设备被控，并在系统中授权辅助功能、录屏与系统录音。&#x27;
+say &#x27;请自行登录账户。脚本不会重启电脑。&#x27;
+exit &quot;$issues&quot;
+</pre>
+</details>
+</section>
+<footer><a href="https://uuyc.163.com/help/macos.html">网易 UU 被控端说明</a><a href="https://claude.com/download">Claude 官方下载</a>独立安装脚本 · 2026-12-18</footer>
+</main><script>
+'use strict';
+const fileInput=document.getElementById('file');
+const result=document.getElementById('result');
+const hashes=new Map([['42f9e4d911a151e023e53d4cb5c14bfab1db0249837942523e7c7eb1151887e8','ZIP 压缩包'],['7de81b40819e39bba3b123a178b4b1dffce47ff1d3edeba09a04e9ced47dcdd9','.command 脚本']]);
+let serial=0;
+document.getElementById('verify').style.display='flex';
+fileInput.addEventListener('change', async () => {
+  const file=fileInput.files[0];
+  const seq=++serial;
+  result.textContent='';
+  if (!file) return;
+  fileInput.value='';
+  result.className='bad';
+  if (file.size!==5446 && file.size!==13599) {
+    result.textContent='文件大小与此版本不符，请勿运行。请从本页重新下载并选择原文件。';
+    return;
+  }
+  try {
+    const digest=await crypto.subtle.digest('SHA-256',await file.arrayBuffer());
+    if (serial!==seq) return;
+    const hex=Array.from(new Uint8Array(digest),b=>b.toString(16).padStart(2,'0')).join('');
+    const match=hashes.get(hex);
+    if (!match) {
+      result.textContent='校验不一致，请勿运行。请重新下载或核实文件来源。';
+      return;
+    }
+    result.className='';
+    result.textContent=match+'与本页发布版本一致。校验只能确认内容一致，请自行核实来源。';
+  } catch {
+    if (serial===seq) result.textContent='当前浏览器无法校验。请使用新版 Safari 或 Chrome，并从 HTTPS 页面重试。';
+  }
+});
+</script>
+</body></html>
